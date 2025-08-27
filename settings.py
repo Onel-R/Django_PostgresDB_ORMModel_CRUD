@@ -4,7 +4,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
         'NAME': 'postgres',
         'USER': 'postgres',
-        'PASSWORD': 'c7EcZMPHwK71EYUL71hSoj2K',
+        'PASSWORD': 'J1HX7vZtRngCekOXeZYB5oMf',
         'HOST': 'postgres',
         'PORT': '5432',
     }

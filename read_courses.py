@@ -10,5 +10,8 @@ application = get_wsgi_application()
 from crud.models import *
 from datetime import date
 
+#Find all courses
+courses = Course.objects.all()
+print(courses)
 
 # Your code starts from here:
